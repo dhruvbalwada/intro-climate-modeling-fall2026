@@ -21,6 +21,7 @@ project:
     - "slides/*.pdf"
     - "slides/week07/**"
     - "slides/week08/**"
+    - "slides/week13/**"
     - "homeworks/*.ipynb"
     - "syllabus/*.docx"
 
